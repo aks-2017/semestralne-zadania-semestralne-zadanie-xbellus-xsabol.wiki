@@ -10,7 +10,7 @@ Fat tree je univerzálna topológia pre poskytovanie výkonnej, spoľahlivej, ro
 * ## OpenFlow 1.0
 
 # Čo chceme overiť
-Cieľom nášho semestrálneho projektu je overiť vysledky článku. Výsledok článku je tabuľka výkonov siete v jednotlivých scenároch (obrazky nižšie) v pomere s výkonom v základnej Fat tree sieti. Výkon siete je charakterizovaný ako šírka pásma. Vzorec na výpočet výkonu v jendotlivých scenároch je šírka pásma v scenáry/ celková šírka pásma.
+Cieľom nášho semestrálneho projektu je overiť vysledky článku. Výsledok článku je tabuľka výkonov siete v jednotlivých scenároch (obrazky nižšie) v pomere s výkonom v základnej Fat tree sieti. Výkon siete je charakterizovaný ako šírka pásma. Vzorec na výpočet výkonu v jednotlivých scenároch je šírka pásma v scenáry/ celková šírka pásma.
 
 # Návrh
 Jednotlivé scenáre, ktoré budu implementované a budeme na nich overovať výsledky článku. Rozdiel medzi článkovou verziou a nami testovanom je počet hostov na jeden access switch. V článkových testoch sú ľ host počítače. V nami implementovaných scenároch bude iba jeden host.
