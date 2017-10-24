@@ -12,7 +12,7 @@ Fat tree je univerzálna topológia pre poskytovanie výkonnej, spoľahlivej, ro
 Je otvorený štandard, protokol, ktorý sa implementuje do sieťových prvkov ako sú prepínače, smerovače a bezdrôtové prístupové body. Tento protokol definuje správy a ich spracúvanie v komunikácií medzi OpenFlow sieťovými prvkami a kontrolérom. V riešení opísanom v článku bol využitý OpenFlow verzie 1.0.
 
 # Čo chceme overiť
-Cieľom nášho semestrálneho projektu je overiť vysledky článku. Výsledok článku je tabuľka výkonov siete v jednotlivých scenároch (obrazky nižšie) v pomere s výkonom v základnej Fat tree sieti. Výkon siete je charakterizovaný ako šírka pásma. Vzorec na výpočet výkonu v jednotlivých scenároch je šírka pásma v scenáry/ celková šírka pásma.
+Cieľom nášho semestrálneho projektu je overiť vysledky článku. Výsledok článku je tabuľka výkonov siete v jednotlivých scenároch (obrazky nižšie) v pomere s výkonom v základnej Fat tree sieti. Výkon siete je charakterizovaný ako šírka pásma. Vzorec na výpočet výkonu v jednotlivých scenároch je šírka pásma v scenáry/ celková šírka pásma. Šírka prenosového pásma sa bude meriať pomocou nástroja iPref.
 
 # Návrh
 Jednotlivé scenáre, ktoré budu implementované a budeme na nich overovať výsledky článku. Rozdiel medzi článkovou verziou a nami testovanom je počet hostov na jeden access switch. V článkových testoch sú ľ host počítače. V nami implementovaných scenároch bude iba jeden host.
