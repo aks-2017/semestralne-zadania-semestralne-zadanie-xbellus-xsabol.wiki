@@ -3,7 +3,10 @@ Link Failure Analysis in SDN Datacenter Using RipL-POX Controller
 http://ieeexplore.ieee.org/document/7440462/
 
 * ## RipL-POX  - https://github.com/brandonheller/riplpox
-Je to jednoduchý data center controller postevený na Ripl. Je to OpenFlow controler, ktorý používa statický popis siete na to aby prepojil jednotlive komponenty. 
+Je to jednoduchý data center controller postevený na Ripl. Je to OpenFlow controler, ktorý používa statický popis siete na to aby prepojil jednotlive komponenty. RipL-POX poskytuje multipath switching.
+
+Ripcord-Lite (RipL) - je to Python knižnica na zjednodušenie vytvorenia "kódu" v dátových centrách, ako sú OpenFlow kontrolery, simulácie a miminet topológie.
+https://github.com/brandonheller/ripl
 
 * ## Fat Tree topologia 
 Fat tree je univerzálna topológia pre poskytovanie výkonnej, spoľahlivej, robustnejšej komunikácií v sieti. Bola vytvorená v roku 1985 Charlsom E. Leisersonom z Massachusetts Institute of Technology. Na rozdiel od Tree topológie kde každá vetva má rovnako hrubé vetvy, bez ohľadu na jej pozíciu v hierarchií, majú vo Fet tree topológií vetvy bližšie ku ku rootu (koreňu stromu) hrubšie vetvy. Hrúbku vetiev, respektíve šírka prenosového pásma v sieti sa teda zväčšuje každým stupňom hierarchie stromu až ku najširšiemu pásmu pri koreni stromu.
