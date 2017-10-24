@@ -1,5 +1,6 @@
 # Náš članok
 Link Failure Analysis in SDN Datacenter Using RipL-POX Controller
+http://ieeexplore.ieee.org/document/7440462/
 
 * ## RipL-POX  - https://github.com/brandonheller/riplpox
 Je to jednoduchý data center controller postevený na Ripl. Je to OpenFlow controler, ktorý používa statický popis siete na to aby prepojil jednotlive komponenty. 
