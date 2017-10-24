@@ -37,3 +37,7 @@ Jednotlivé scenáre, ktoré budu implementované a budeme na nich overovať vý
 
 ## Scenár 6
 ![](https://imgur.com/YSk6mHn.jpg)
+
+## Overovaný výsledok
+Táto tabúľka reprzentuje jednotlivé výkony v scenároch. Našou semestrálnou úlohou je overiť výsledky z článku.
+![](https://imgur.com/hRUftcm.jpg) 
