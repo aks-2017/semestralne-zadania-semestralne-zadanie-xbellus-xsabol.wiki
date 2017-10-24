@@ -8,6 +8,7 @@ Je to jednoduchý data center controller postevený na Ripl. Je to OpenFlow cont
 Fat tree je univerzálna topológia pre poskytovanie výkonnej, spoľahlivej, robustnejšej komunikácií v sieti. Bola vytvorená v roku 1985 Charlsom E. Leisersonom z Massachusetts Institute of Technology. Na rozdiel od Tree topológie kde každá vetva má rovnako hrubé vetvy, bez ohľadu na jej pozíciu v hierarchií, majú vo Fet tree topológií vetvy bližšie ku ku rootu (koreňu stromu) hrubšie vetvy. Hrúbku vetiev, respektíve šírka prenosového pásma v sieti sa teda zväčšuje každým stupňom hierarchie stromu až ku najširšiemu pásmu pri koreni stromu.
 
 * ## OpenFlow 1.0
+Je otvorený štandard, protokol, ktorý sa implementuje do sieťových prvkov ako sú prepínače, smerovače a bezdrôtové prístupové body. Tento protokol definuje správy a ich spracúvanie v komunikácií medzi OpenFlow sieťovými prvkami a kontrolérom. V riešení opísanom v článku bol využitý OpenFlow verzie 1.0.
 
 # Čo chceme overiť
 Cieľom nášho semestrálneho projektu je overiť vysledky článku. Výsledok článku je tabuľka výkonov siete v jednotlivých scenároch (obrazky nižšie) v pomere s výkonom v základnej Fat tree sieti. Výkon siete je charakterizovaný ako šírka pásma. Vzorec na výpočet výkonu v jednotlivých scenároch je šírka pásma v scenáry/ celková šírka pásma.
