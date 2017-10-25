@@ -18,31 +18,32 @@ Je otvorený štandard, protokol, ktorý sa implementuje do sieťových prvkov a
 Cieľom nášho semestrálneho projektu je overiť vysledky článku. Výsledok článku je tabuľka výkonov siete v jednotlivých scenároch (obrazky nižšie) v pomere s výkonom v základnej Fat tree sieti. Výkon siete je charakterizovaný ako šírka pásma. Vzorec na výpočet výkonu v jednotlivých scenároch je šírka pásma v scenáry/ celková šírka pásma. Šírka prenosového pásma sa bude meriať pomocou nástroja iPref.
 
 # Návrh
-Jednotlivé scenáre, ktoré budu implementované a budeme na nich overovať výsledky článku. Rozdiel medzi článkovou verziou a nami testovanom je počet hostov na jeden access switch. V článkových testoch sú ľ host počítače. V nami implementovaných scenároch bude iba jeden host.
+Jednotlivé scenáre, ktoré budu implementované a budeme na nich overovať výsledky článku. Rozdiel medzi článkovou verziou a nami testovanom je počet hostov na jeden access switch. V článkových testoch sú 2 host počítače. V nami implementovaných scenároch bude iba jeden host.
 
-## Scenár 1
+## Scenár 1 - 1 Aggregation down
 ![](https://imgur.com/OW4KOGk.jpg)
 
-## Scenár 2
+## Scenár 2 - 2 Aggregation down
 ![](https://imgur.com/QPrGQtd.jpg)
 
-## Scenár 3
+## Scenár 3 - 3 Aggregation down
 ![](https://imgur.com/VRCgjf1.jpg)
 
-## Scenár 4
+## Scenár 4 - 1 Core down
 ![](https://imgur.com/ywIIDNw.jpg)
 
-## Scenár 5
+## Scenár 5 - 1 Core & Aggregation down
 ![](https://imgur.com/XZQhufL.jpg)
 
-## Scenár 6
+## Scenár 6 - 2 Core down
 ![](https://imgur.com/YSk6mHn.jpg)
+
+## Performance
+h_x a h_y predstavuju vsetky dvojice hostov
+![](https://i.imgur.com/wRJgWvg.png)
 
 ## Overovaný výsledok
 Táto tabúľka reprzentuje jednotlivé výkony v scenároch. Našou semestrálnou úlohou je overiť výsledky z článku.
 
 ![](https://imgur.com/hRUftcm.jpg) 
 
-## Performance
-h_x a h_y predstavuju vsetky dvojice hostov
-![](https://i.imgur.com/wRJgWvg.png)
