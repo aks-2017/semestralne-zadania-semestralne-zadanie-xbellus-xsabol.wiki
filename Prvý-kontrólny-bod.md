@@ -42,3 +42,7 @@ Jednotlivé scenáre, ktoré budu implementované a budeme na nich overovať vý
 Táto tabúľka reprzentuje jednotlivé výkony v scenároch. Našou semestrálnou úlohou je overiť výsledky z článku.
 
 ![](https://imgur.com/hRUftcm.jpg) 
+
+## Performance
+h_x a h_y predstavuju vsetky dvojice hostov
+![](https://i.imgur.com/wRJgWvg.png)
