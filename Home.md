@@ -8,3 +8,6 @@ Shutdown switch or link:
 mininet> switch s1 {start | stop} 
 mininet> link end1 end2 {up | down}
 ```
+
+Resources:
+- http://csie.nqu.edu.tw/smallko/sdn/sdn.htm
