@@ -1,1 +1,10 @@
-Welcome to the semestralne-zadania-semestralne-zadanie-70495-54288 wiki!
+Starting floodlight (http://localhost:8080/ui/pages/topology.html):
+```
+java -jar target/floodlight.jar
+```
+
+Shutdown switch or link:
+```
+mininet> switch s1 {start | stop} 
+mininet> link end1 end2 {up | down}
+```
