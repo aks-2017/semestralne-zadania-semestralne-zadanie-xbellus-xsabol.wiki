@@ -1,3 +1,9 @@
+Start mininet and POX
+```
+sudo mn --custom ~/ripl/ripl/mn.py --topo ft,4 --controller=remote --mac
+~/pox/pox.py riplpox.riplpox --topo=ft,4 --routing=random --mode=reactive
+```
+
 Starting floodlight (http://localhost:8080/ui/pages/topology.html):
 ```
 java -jar target/floodlight.jar
