@@ -11,3 +11,42 @@ mininet> link end1 end2 {up | down}
 
 Resources:
 - http://csie.nqu.edu.tw/smallko/sdn/sdn.htm
+
+---
+
+### RIPL hack
+Helper function:
+
+ripl/ripl/dctopo.py
+```
+# name in form x_x_x
+#              01234
+def get_layer(name):
+        core = 0
+        agg = 1
+        access = 2
+        host = 3
+
+        if name[0] is "4":
+                return core
+
+        if (name[4] is "1") and (name[2] is "0" or name[2] is "1"):
+                return access
+
+        if (name[4] is "1") and (name[2] is "2" or name[2] is "3"):
+                return agg
+
+        return host
+
+...
+
+
+    def layer(self, name):
+        '''Return layer of a node
+
+        @param name name of switch
+        @return layer layer of switch
+        '''
+        #return self.node_specs[name]['layer']
+        return get_layer(name)
+```
