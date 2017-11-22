@@ -1,17 +1,21 @@
-Enviroment install:
+### Enviroment install:
 ```
 install.sh
 ```
 
-Start mininet and POX
+### libopenflow fix
+Modify the `pox/pox/openflow/libopenflow_01.py` on the line 2311 add:
+```
+    if buffer_id == -1:
+        buffer_id = 0
+```
+
+... not sure if this hack is OK, but after this, the `mininet> pingall` works OK
+
+### Start mininet and POX
 ```
 sudo mn --custom ~/ripl/ripl/mn.py --topo ft,4 --controller=remote --mac
 ~/pox/pox.py riplpox.riplpox --topo=ft,4 --routing=random --mode=reactive
-```
-
-Starting floodlight (http://localhost:8080/ui/pages/topology.html):
-```
-java -jar target/floodlight.jar
 ```
 
 Shutdown switch or link:
@@ -65,11 +69,3 @@ def get_layer(name):
 ---
 
 After all problems we had, it was suggested that we try to downgrade mininet and use the 2.0.0 verion
-
-However we had to modify the libopenflow on the like 2311 add:
-```
-    if buffer_id == -1:
-        buffer_id = 0
-```
-
-... not sure if this hack is OK, but after this, the `mininet> pingall` works OK
