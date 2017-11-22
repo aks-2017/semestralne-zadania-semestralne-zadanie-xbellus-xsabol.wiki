@@ -61,3 +61,7 @@ def get_layer(name):
         #return self.node_specs[name]['layer']
         return get_layer(name)
 ```
+
+---
+
+After all problems we had, it was suggested that we try to downgrade mininet and use the 2.0.0 verion
