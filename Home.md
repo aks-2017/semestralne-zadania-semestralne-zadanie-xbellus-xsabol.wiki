@@ -65,3 +65,11 @@ def get_layer(name):
 ---
 
 After all problems we had, it was suggested that we try to downgrade mininet and use the 2.0.0 verion
+
+However we had to modify the libopenflow on the like 2311 add:
+```
+    if buffer_id == -1:
+        buffer_id = 0
+```
+
+... not sure if this hack is OK, but after this, the `mininet> pingall` works OK
