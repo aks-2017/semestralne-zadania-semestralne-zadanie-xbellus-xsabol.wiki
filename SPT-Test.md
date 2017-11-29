@@ -31,6 +31,14 @@ mininet> link s2001 s3001 down
 ```
 
 Watch as the ping stops and comes back up after few seconds.
+We measured this time accross multiple scenarios, and we always got time bigger than 30 seconds.
+
+|  Scenario |  Switch down  | Time for convergence [s] |  
+|---|---|---|
+| 1  |  2001 | 32.55  |  
+| 2  |  2001, 1003 |  33.67 |  
+| 3  | 2001, 1003, 2008  |  34.23 |  
+
 
 
 ### Topology
