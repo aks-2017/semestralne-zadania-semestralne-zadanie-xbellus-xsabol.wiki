@@ -1,3 +1,4 @@
+### Setup 
 In order to setup STP with RYU, a simple modification to RYU has to be done edit `ryu/ryu/lib/packet/bpdu.py`:
 
 ```
@@ -10,7 +11,7 @@ Re-install ryu
 python setup.py install
 ```
 
-
+### Run
 Run mininet script and RYU:
 ```
 ./fattree.py
@@ -43,5 +44,7 @@ We measured this time accross multiple scenarios, and we always got time bigger 
 
 ### Topology
 ![](https://i.imgur.com/qWIypnx.png)
-Source: 
+Generated using: http://demo.spear.narmox.com/app/?apiurl=demo#!/mininet
+
+### Sources: 
 https://osrg.github.io/ryu-book/en/html/spanning_tree.html
