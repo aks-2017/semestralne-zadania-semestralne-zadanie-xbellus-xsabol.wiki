@@ -15,4 +15,7 @@ V práci používame verziu carp, ktorá bola doporučovaná autormi [ripLpoxu](
 
 Pri verziách mininetu sme riešili viacero problémov. Riešenie bolo používanie verzie 2.0.0. Počas testovania sme zistili, že verzia 2.0.0 nemá implementovaný príkaz switch stop. Tak isto ako 2.1.0. Namiesto samotného vypínania switchov sme sa rozhodli, že budeme vypínať linky medzi switchami.
 
+## Ďalšie riešenia problemov
+
+![](https://imgur.com/wLaIzMS)
 
