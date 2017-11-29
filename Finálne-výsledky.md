@@ -17,5 +17,15 @@ Pri verziách mininetu sme riešili viacero problémov. Riešenie bolo používa
 
 ## Ďalšie riešenia problemov
 
-![](https://imgur.com/wLaIzMS)
+Prvý error bol pri spustení prikazu pingall. Problem bol v libopenflow.py v pox kontrolery, kde bolo potrebné definovať implicitne buffer_id. 
 
+Line 2311:
+    if buffer_id == -1:
+        buffer_id = 0
+
+Druhý problem bol v tom, že v mininete po zadani prikazu link sw1 sw2 down sa linka medzi switchmi nevypla a nadalej sa používala. V minite 2.1.0 prikaz link sw1 sw2 down fungoval ale kontroler nedokazal nastavovať novú cestu. Naše riešenie bolo pridať do subore ripl/ripl/dctopo.py if kde bude podľa agg_id switcha rozhodovať či vytvoriť daný switch alebo nevytvoriť.
+
+![](https://imgur.com/wLaIzMS.jpg)
+
+## Konečný problém
+Pri zmene topológií, teda vypnutí liniek medzi switchami v mininete kontroler nevedel pracovať s novou topológiou, kdeže bol sušťaný s topológiou 4 fat-tree. ~/pox/pox.py riplpox.riplpox --topo=ft,4 --routing=random --mode=reactive
