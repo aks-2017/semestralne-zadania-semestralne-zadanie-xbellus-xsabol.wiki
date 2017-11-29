@@ -3,9 +3,16 @@
 Na overovanie výsledkov sme potrebovali použiť rovnaké prostredie aké bolo použité v článku. V článku sú spomenuté nástroje aké autori pri meraní použili ale nekonkretizujú o aké verzie jednotlivých nástrojov ide. Autori využívajú nástroje s verejnými git repozitármi, takže naše merania sme realizovali na verziách nástrojov nastavených podľa preferencií jednotlivých repozitárov.
 
 ## RipL
-Ako sme spominali v kontrolnom body využivme Ripl Python library to simplify the creation of data center code
+Ako sme spominali už v  kontrolnom body využivme Ripl, teda python knižnicu. Konkrétne jej najvyššiu verziu, ktorá bola commitnutá 350ff5c  on Jun 21, 2013. 
 
-## Riplpox
+## RipLPox
+Pri RipLPox kontrolery bala tiež použitá posledná commitnutá verzia (commit 9e8eb84) z 21. júna 2013. 
 
 ## Pox
+V práci používame verziu carp, ktorá bola doporučovaná autormi [ripLpoxu](https://github.com/brandonheller/riplpox/blob/master/INSTALL) ako jedina overená verzia. Tiež ako ripL a ripLpox aj tu je posledný commit z roku 2013. 
+
+## Mininet
+
+
+
 
