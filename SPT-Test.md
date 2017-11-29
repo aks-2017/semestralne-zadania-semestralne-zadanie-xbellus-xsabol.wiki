@@ -1,12 +1,37 @@
-In order to setup STP with RYU, a simple modification to RYU has to be done:
-
-ryu/ryu/lib/packet/bpdu.py:
+In order to setup STP with RYU, a simple modification to RYU has to be done edit `ryu/ryu/lib/packet/bpdu.py`:
 
 ```
 # BPDU destination
 #BRIDGE_GROUP_ADDRESS = '01:80:c2:00:00:00'
 BRIDGE_GROUP_ADDRESS = '01:80:c2:00:00:0e'
 ```
+Re-install ryu
+```
+python setup.py install
+```
+
+
+Run mininet script and RYU:
+```
+./fattree.py
+ryu-manager ryu.app.simple_switch_stp_13
+```
+
+Wait until STP has converged (30 secs cca.)
+
+Start infinite ping between h001 and h008:
+```
+mininet> xterm h001
+...
+ping 10.0.0.8
+```
+Now shut links in mininet like this:
+```
+mininet> link s2001 s3001 down 
+```
+
+Watch as the ping stops and comes back up after few seconds.
+
 
 ### Topology
 ![](https://i.imgur.com/qWIypnx.png)
